@@ -1,0 +1,6 @@
+incident_id,description,location,reported_by,date
+1,Gas leak detected in sector 4,Plant A,John Doe,2025-06-01
+2,Worker slipped near main exit,Plant B,Jane Smith,2025-06-02
+3,Overheating reported in generator room,Plant A,James Lee,2025-06-03
+4,Electrical short circuit in control panel,Plant C,Alice Ray,2025-06-04
+5,Forklift collision in warehouse,Plant B,Tom Cruise,2025-06-05

@@ -1,0 +1,27 @@
+# docker-compose.yml
+services:
+  postgres:
+    image: postgres:15
+    container_name: safety_postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: safety_user
+      POSTGRES_PASSWORD: safety_pass
+      POSTGRES_DB: safety_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    restart: always
+    ports:
+      - "5050:80"  # You can also change to "8080:80" if 5050 doesn't work
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@safety.io
+      PGADMIN_DEFAULT_PASSWORD: admin12
+
+volumes:
+  postgres_data:
